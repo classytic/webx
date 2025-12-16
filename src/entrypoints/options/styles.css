@@ -1,0 +1,8 @@
+/* Import extension page styles (Tailwind v4 + base) */
+@import '../../styles/extension.css';
+
+/* Options page specific */
+body {
+  min-height: 100vh;
+}
+

@@ -1,0 +1,4 @@
+/* Extension pages (popup/options/newtab/etc) */
+@import './tailwind.css';
+@import './extension-pages.css';
+

@@ -1,0 +1,9 @@
+/* Import extension page styles (Tailwind v4 + base) */
+@import '../../styles/extension.css';
+
+/* Popup-specific overrides */
+body {
+  width: 380px;
+  min-height: 400px;
+  overflow-x: hidden;
+}
